@@ -19,7 +19,7 @@
       "inputs": ["source/**", "tsconfig*.json", "package.json"],
       "outputs": ["distribution/**"]
     },
-    "documentation": {
+    "documentation:build": {
       "inputs": ["source/**", "typedoc.json", "README.md"],
       "outputs": ["documentation/**"]
     }
