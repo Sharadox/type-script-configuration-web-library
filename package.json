@@ -1,6 +1,6 @@
 {
   "name": "@sharadox/type-script-configuration-web-library",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "Shared TypeScript configurations for Sharadox projects: Node tools, React libraries, Next.js applications and library builds.",
   "private": false,
   "license": "SEE LICENSE IN LICENSE.md",
