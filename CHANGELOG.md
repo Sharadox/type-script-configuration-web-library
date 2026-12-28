@@ -2,6 +2,10 @@
 
 What changed in each version of `@sharadox/type-script-configuration-web-library`, newest first.
 
+## 0.2.5
+
+Luis Pires Decor: account system 0.41 and the Application, open only to the owner
+
 ## 0.2.4
 
 License hub layout (LICENSE.md, texts in source/license), AGENTS.md, flat workspace paths, verb-named scripts and changelog entries for every version; no change to the code.
